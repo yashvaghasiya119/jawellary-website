@@ -1,0 +1,5 @@
+
+{
+  "name": "Aura Jewels",
+  "description": "An elegant e-commerce web application for a luxury jewellery brand. It features a product catalog, user and admin roles for content management, and a sophisticated design. The state is managed using React Redux Toolkit, and it simulates backend functionalities for a seamless frontend experience."
+}
